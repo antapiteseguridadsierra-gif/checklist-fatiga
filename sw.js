@@ -1,4 +1,4 @@
-const CACHE = 'checklist-v7';
+const CACHE = 'checklist-v8';
 const ICONS_CSS = 'https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css';
 const LOCAL = ['./', 'index.html', 'manifest.json', 'icon.svg'];
 
